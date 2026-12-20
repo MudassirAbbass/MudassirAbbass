@@ -1,16 +1,19 @@
-## Hi there 👋
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/observatory-mobile.svg">
+  <img src="./assets/observatory.svg" width="100%" alt="Mudassir · @MudassirAbbass · Machine Learning and Data Science">
+</picture>
 
-<!--
-**MudassirAbbass/MudassirAbbass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for inspecting machine learning models. I’m interested in what happens when you give a model less context, ask it to make a faster prediction, or let a person review a close call.
 
-Here are some ideas to get you started:
+## Selected experiments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Document Radar](https://github.com/MudassirAbbass/Document-Radar) · What changes when you shorten a passage?**  
+In a [24-question test](https://github.com/MudassirAbbass/Document-Radar/blob/main/reference.json), the right source still ranked first every time. Its similarity score fell for six questions, a change that accuracy alone missed.
+
+**[VisionQueue](https://github.com/MudassirAbbass/VisionQueue-Inspection-Lab) · Which predictions need a second look?**  
+I built a review queue for handwritten digits. When the model’s top two guesses are close, a reviewer can inspect the image and correct the label.
+
+**[EdgeVision](https://github.com/MudassirAbbass/EdgeVision-Benchmark) · How much speed does an earlier exit buy?**  
+In one [CPU benchmark](https://github.com/MudassirAbbass/EdgeVision-Benchmark/blob/main/reference.json), stopping SqueezeNet earlier saved 2.4 ms at the median but cost 20 percentage points of accuracy on a small digit sample.
+
+[Browse all repositories →](https://github.com/MudassirAbbass?tab=repositories)
