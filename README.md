@@ -16,4 +16,6 @@ I built a review queue for handwritten digits. When the model’s top two guesse
 **[EdgeVision](https://github.com/MudassirAbbass/EdgeVision-Benchmark) · How much speed does an earlier exit buy?**  
 In one [CPU benchmark](https://github.com/MudassirAbbass/EdgeVision-Benchmark/blob/main/reference.json), stopping SqueezeNet earlier saved 2.4 ms at the median but cost 20 percentage points of accuracy on a small digit sample.
 
+[![Animated calendar art from 2024 to 2026, with a rocket flying over three generated patterns](./assets/calendar-flight.svg)](https://github.com/MudassirAbbass/calendar-art)
+
 [Browse all repositories →](https://github.com/MudassirAbbass?tab=repositories)

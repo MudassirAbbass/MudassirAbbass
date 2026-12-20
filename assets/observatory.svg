@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
 <title id="title">Mudassir · Machine Learning and Data Science</title>
-<desc id="desc">A mountaintop observatory at dusk. A meteor crosses the sky as city lights shimmer.</desc>
+<desc id="desc">A mountaintop observatory at dusk. A satellite orbits above the telescope. A meteor crosses the sky as city lights shimmer.</desc>
 <defs>
   <clipPath id="frame"><rect width="1200" height="360" rx="21"/></clipPath>
   <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080f27"/><stop offset="0.19" stop-color="#1d315b"/><stop offset="0.36" stop-color="#86577a"/><stop offset="0.54" stop-color="#f18578"/><stop offset=".82" stop-color="#ffc07f"/></linearGradient>
@@ -41,6 +41,15 @@
   @keyframes drift{from{transform:translateX(-6px)}to{transform:translateX(7px);opacity:.15}}
   @keyframes signal{0%{transform:scale(.55);opacity:.95}85%,100%{transform:scale(1.9);opacity:0}}
   @media(prefers-reduced-motion:reduce){.glint,.wake,.meteor,.aura,.signal{animation:none}.meteor,.signal{opacity:0}}
+
+  .orbiter{animation:orbit 14s linear infinite alternate;transform:translate(625px,112px) rotate(-45deg)}
+  .guide{animation:dash 16s linear infinite}
+  .radio{animation:transmit 2.6s ease-out infinite;transform-origin:0 18px}
+  .radio.late{animation-delay:-1.3s}
+  @keyframes orbit{0%{transform:translate(566px,192px) rotate(-65deg)}25%{transform:translate(625px,112px) rotate(-45deg)}50%{transform:translate(710px,51px) rotate(-26deg)}75%{transform:translate(821px,8px) rotate(-15deg)}100%{transform:translate(958px,-19px) rotate(-6deg)}}
+  @keyframes dash{to{stroke-dashoffset:-144}}
+  @keyframes transmit{0%{opacity:0;transform:scale(.6)}22%{opacity:1}100%{opacity:0;transform:scale(1.95)}}
+  @media(prefers-reduced-motion:reduce){.orbiter,.guide,.radio{animation:none}.radio.late{opacity:0}}
 </style>
 <g clip-path="url(#frame)">
 <rect width="1200" height="360" fill="url(#sky)"/>
@@ -71,6 +80,24 @@
 <g transform="translate(0 0)">
 <g transform="translate(873 38)"><g class="meteor"><path d="M0 0L104 -33L1 2Z" fill="url(#tail)"/><circle r="2" fill="#fffacd"/></g></g>
 <g transform="translate(1178 30)"><g class="meteor second"><path d="M0 0L87 -28L1 2Z" fill="url(#tail)"/><circle r="2" fill="#fffacd"/></g></g>
+</g>
+<path d="M566 192 Q640 12 958 -19" fill="none" stroke="#a1e8ff" stroke-dasharray="3 9" stroke-width="1.5" opacity=".45" class="guide"/>
+<g class="orbiter">
+ <g transform="scale(1.04)">
+  <g stroke="#8affed" fill="none" stroke-linecap="round" stroke-width="1.6">
+   <path class="radio" d="M-7 25Q0 32 7 25"/><path class="radio late" d="M-7 25Q0 32 7 25"/>
+  </g>
+  <path d="M-21 0H21" stroke="#cbdcfc" stroke-width="4"/>
+  <g fill="#2856a2" stroke="#9ee5ff" stroke-width="1.3">
+   <rect x="-39" y="-10" width="25" height="20" rx="2"/><rect x="14" y="-10" width="25" height="20" rx="2"/>
+   <path stroke-width=".9" d="M-31 -10V10M-22 -10V10M-39 0H-14M22 -10V10M31 -10V10M14 0H39"/>
+  </g>
+  <path d="M-3 -8V-18H3V-8" fill="#ffd090"/>
+  <circle cy="-18" r="3" fill="#7effe4" class="glint"/>
+  <rect x="-9" y="-12" width="18" height="24" rx="3" fill="#ffbd66"/>
+  <path d="M-8 -7H8V1H-8Z" fill="#fff2c0"/><path d="M0 7V18" stroke="#bdd9ef" stroke-width="3"/>
+  <path d="M-12 20Q0 5 12 20Z" fill="#e8f7ff"/><circle cy="22" r="2" fill="#a1ffef"/>
+ </g>
 </g>
 <g font-family="Arial, Helvetica, sans-serif" transform="translate(64 96)">
  <circle cx="9" cy="-6" r="6" fill="#69e8d4"/><circle cx="9" cy="-6" r="9" class="signal" stroke="#69e8d4" fill="none" stroke-width="1.5"/>
