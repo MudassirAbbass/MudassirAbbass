@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/observatory-mobile.svg">
-  <img src="./assets/observatory.svg" width="100%" alt="Mudassir Abbas · Machine Learning and Data Science · Islamabad, Pakistan">
+  <img src="https://raw.githubusercontent.com/MudassirAbbass/MudassirAbbass/main/assets/observatory.svg?v=2" width="100%" alt="Mudassir Abbas · Machine Learning and Data Science · Islamabad, Pakistan">
 </picture>
 
 I’m a computer science student in Islamabad. I build tools that help people inspect machine learning models, from the passages a search engine retrieves to the handwritten digits a classifier struggles to read.
@@ -10,7 +10,7 @@ I’m a computer science student in Islamabad. I build tools that help people in
 ## Machine learning experiments
 
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/experiments-mobile.svg">
+  <source media="(max-width: 960px)" srcset="./assets/experiments-mobile.svg">
   <img src="./assets/experiments.svg" width="100%" alt="Document Radar recorded 6 lower scores in 24 searches. VisionQueue flagged 14 of 40 digits. EdgeVision measured median CPU times of 9.23 and 11.66 ms.">
 </picture>
 
