@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="540" viewBox="0 0 690 540" role="img" aria-labelledby="title desc">
+<title id="title">Three machine learning experiments</title>
+<desc id="desc">Document Radar shows the similarity change per question. Six coral bars fall below zero. VisionQueue highlights fourteen predictions for review in gold. EdgeVision compares median CPU times of 9.23 and 11.66 milliseconds.</desc>
+<defs>
+  <linearGradient id="surface" x2="0.8" y2="1"><stop stop-color="#132a46"/><stop offset="1" stop-color="#08162c"/></linearGradient>
+  <linearGradient id="beam"><stop stop-color="#b9f7fb" stop-opacity="0"/><stop offset="1" stop-color="#cbf9ff" stop-opacity=".23"/></linearGradient>
+  <clipPath id="bounds"><rect x="-3" y="-2" width="328" height="126" rx="5"/></clipPath>
+</defs>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .scan{animation:sweep 8s linear infinite;opacity:0}
+  .second{animation-delay:-5.2s}
+  .tick{animation:ping 8s ease-out infinite}
+  @keyframes sweep{0%{transform:translateX(-5px);opacity:0}3%,28%{opacity:1}34%,100%{opacity:0;transform:translateX(380px)}}
+  @keyframes ping{0%,64%,94%,100%{opacity:.22}76%{opacity:1}}
+  .bar{animation:enter 1.25s cubic-bezier(.18,.75,.2,1) both}
+  @keyframes enter{from{transform:scaleX(.1);opacity:.45}to{transform:scaleX(1);opacity:1}}
+  @media(prefers-reduced-motion:reduce){.scan,.tick,.bar{animation:none}.tick{opacity:.5}}
+</style>
+<g transform="translate(0 0)">
+<rect x="0" y="0" width="690" height="168" rx="21" fill="url(#surface)" />
+<text x="28" y="57" font-size="31" fill="#f1f6ff" font-weight="700" >Document Radar</text><text x="28" y="105" font-size="32" fill="#62e2cc" font-weight="700" >6 of 24</text><text x="28" y="139" font-size="26" fill="#bfd3e6" >scores fell</text>
+<g transform="translate(333 24)"><rect x="0" y="68" width="9" height="4.5" rx="2" fill="#ff977f" /><rect x="13.5" y="2.75" width="9" height="65.25" rx="2" fill="#62e2cc" /><rect x="27" y="56.3" width="9" height="11.7" rx="2" fill="#62e2cc" /><rect x="40.5" y="40.1" width="9" height="27.9" rx="2" fill="#62e2cc" /><rect x="54" y="36.5" width="9" height="31.500000000000004" rx="2" fill="#62e2cc" /><rect x="67.5" y="68" width="9" height="41.85" rx="2" fill="#ff977f" /><rect x="81" y="68" width="9" height="3.6" rx="2" fill="#ff977f" /><rect x="94.5" y="63.95" width="9" height="4.05" rx="2" fill="#62e2cc" /><rect x="108" y="68" width="9" height="14.4" rx="2" fill="#ff977f" /><rect x="121.5" y="13.550000000000004" width="9" height="54.449999999999996" rx="2" fill="#62e2cc" /><rect x="135" y="13.100000000000001" width="9" height="54.9" rx="2" fill="#62e2cc" /><rect x="148.5" y="47.75" width="9" height="20.25" rx="2" fill="#62e2cc" /><rect x="162" y="62.6" width="9" height="5.4" rx="2" fill="#62e2cc" /><rect x="175.5" y="55.85" width="9" height="12.15" rx="2" fill="#62e2cc" /><rect x="189" y="53.15" width="9" height="14.850000000000001" rx="2" fill="#62e2cc" /><rect x="202.5" y="37.4" width="9" height="30.6" rx="2" fill="#62e2cc" /><rect x="216" y="48.2" width="9" height="19.799999999999997" rx="2" fill="#62e2cc" /><rect x="229.5" y="24.35" width="9" height="43.65" rx="2" fill="#62e2cc" /><rect x="243" y="51.8" width="9" height="16.2" rx="2" fill="#62e2cc" /><rect x="256.5" y="34.7" width="9" height="33.3" rx="2" fill="#62e2cc" /><rect x="270" y="53.15" width="9" height="14.850000000000001" rx="2" fill="#62e2cc" /><rect x="283.5" y="68" width="9" height="47.25" rx="2" fill="#ff977f" /><rect x="297" y="43.7" width="9" height="24.3" rx="2" fill="#62e2cc" /><rect x="310.5" y="68" width="9" height="4.949999999999999" rx="2" fill="#ff977f" /><path d="M-3 68H324" stroke="#abc1df" opacity=".65"/><g clip-path="url(#bounds)"><g class="scan "><rect x="-57" y="-2" width="57" height="126" fill="url(#beam)"/><path d="M0 -2V124" stroke="#62e2cc" stroke-width="3"/></g></g></g></g>
+<g transform="translate(0 186)">
+<rect x="0" y="0" width="690" height="168" rx="21" fill="url(#surface)" />
+<text x="28" y="57" font-size="31" fill="#f1f6ff" font-weight="700" >VisionQueue</text><text x="28" y="105" font-size="32" fill="#ffc882" font-weight="700" >14 of 40</text><text x="28" y="139" font-size="26" fill="#bfd3e6" >digits flagged</text>
+<g transform="translate(333 24)"><rect x="4" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="17" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">0</text>
+<rect x="36" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="49" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">4</text>
+<rect x="68" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="81" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">3</text>
+<rect x="100" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="113" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">8</text>
+<rect x="132" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="145" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">8</text>
+<rect x="164" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="177" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">5</text>
+<rect x="196" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="209" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">9</text>
+<rect x="228" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="241" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">4</text>
+<rect x="260" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="273" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">3</text>
+<rect x="292" y="1" width="26" height="26" rx="5" fill="#59412e" /><text x="305" y="20" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">7</text>
+<rect x="4" y="32" width="26" height="26" rx="5" fill="#59412e" /><text x="17" y="51" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">5</text>
+<rect x="36" y="32" width="26" height="26" rx="5" fill="#59412e" /><text x="49" y="51" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">1</text>
+<rect x="68" y="32" width="26" height="26" rx="5" fill="#59412e" /><text x="81" y="51" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">8</text>
+<rect x="100" y="32" width="26" height="26" rx="5" fill="#59412e" /><text x="113" y="51" font-size="17" fill="#ffc882" font-weight="700" text-anchor="middle">0</text>
+<rect x="132" y="32" width="26" height="26" rx="5" fill="#193753" /><text x="145" y="51" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">9</text>
+<rect x="164" y="32" width="26" height="26" rx="5" fill="#193753" /><text x="177" y="51" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">4</text>
+<rect x="196" y="32" width="26" height="26" rx="5" fill="#193753" /><text x="209" y="51" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">2</text>
+<rect x="228" y="32" width="26" height="26" rx="5" fill="#193753" /><text x="241" y="51" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">2</text>
+<rect x="260" y="32" width="26" height="26" rx="5" fill="#193753" /><text x="273" y="51" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">3</text>
+<rect x="292" y="32" width="26" height="26" rx="5" fill="#193753" /><text x="305" y="51" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">5</text>
+<rect x="4" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="17" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">7</text>
+<rect x="36" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="49" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">5</text>
+<rect x="68" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="81" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">4</text>
+<rect x="100" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="113" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">7</text>
+<rect x="132" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="145" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">8</text>
+<rect x="164" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="177" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">5</text>
+<rect x="196" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="209" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">9</text>
+<rect x="228" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="241" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">7</text>
+<rect x="260" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="273" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">7</text>
+<rect x="292" y="63" width="26" height="26" rx="5" fill="#193753" /><text x="305" y="82" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">0</text>
+<rect x="4" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="17" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">6</text>
+<rect x="36" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="49" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">3</text>
+<rect x="68" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="81" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">6</text>
+<rect x="100" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="113" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">6</text>
+<rect x="132" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="145" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">4</text>
+<rect x="164" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="177" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">6</text>
+<rect x="196" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="209" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">1</text>
+<rect x="228" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="241" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">1</text>
+<rect x="260" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="273" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">3</text>
+<rect x="292" y="94" width="26" height="26" rx="5" fill="#193753" /><text x="305" y="113" font-size="17" fill="#afd0ed" font-weight="700" text-anchor="middle">1</text><g clip-path="url(#bounds)"><g class="scan second"><rect x="-57" y="-2" width="57" height="126" fill="url(#beam)"/><path d="M0 -2V124" stroke="#ffc882" stroke-width="3"/></g></g></g></g>
+<g transform="translate(0 372)">
+<rect x="0" y="0" width="690" height="168" rx="21" fill="url(#surface)" />
+<text x="28" y="57" font-size="31" fill="#f1f6ff" font-weight="700" >EdgeVision</text><text x="28" y="105" font-size="32" fill="#b2adff" font-weight="700" >2.43 ms</text><text x="28" y="139" font-size="26" fill="#bfd3e6" >median gap</text>
+<g transform="translate(333 24)"><text x="0" y="21" font-size="21" fill="#f1f6ff" font-weight="700" >Fire 5</text><text x="320" y="21" font-size="21" fill="#f1f6ff" text-anchor="end">9.23 ms</text><rect x="0" y="34" width="320" height="14" rx="7" fill="#223952" /><rect class="bar" x="0" y="34" width="246.05333333333334" height="14" rx="7" fill="#62e2cc" /><rect x="238.05333333333334" y="37" width="6" height="8" rx="3" fill="#ffffff" class="tick"/>
+<text x="0" y="83" font-size="21" fill="#f1f6ff" font-weight="700" >Fire 9</text><text x="320" y="83" font-size="21" fill="#f1f6ff" text-anchor="end">11.66 ms</text><rect x="0" y="96" width="320" height="14" rx="7" fill="#223952" /><rect class="bar" x="0" y="96" width="310.85333333333335" height="14" rx="7" fill="#b2adff" /><rect x="302.85333333333335" y="99" width="6" height="8" rx="3" fill="#ffffff" class="tick"/></g></g>
+</svg>
