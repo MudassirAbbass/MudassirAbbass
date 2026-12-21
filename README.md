@@ -22,6 +22,11 @@ In one [CPU benchmark](https://github.com/MudassirAbbass/EdgeVision-Benchmark/bl
 I built a fictional Pakistani restaurant website with scroll-driven food photography, an interactive menu, and a demo reservation flow.  
 ZEROES · Mudassir Abbas
 
-[![Animated calendar art from 2024 to 2026, with a rocket flying over three generated patterns](./assets/calendar-flight.svg)](https://github.com/MudassirAbbass/calendar-art)
+<a href="https://github.com/MudassirAbbass/calendar-art">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/calendar-still.svg">
+    <img src="./assets/calendar-flight.svg" width="100%" alt="Generated calendar art with 155 lit days in 2024, 265 in 2025 and 242 in 2026">
+  </picture>
+</a>
 
 [Browse all repositories →](https://github.com/MudassirAbbass?tab=repositories)
