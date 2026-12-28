@@ -5,13 +5,66 @@
 
 I’m **Mudassir Abbas**, a computer science student in Islamabad. I build tools for inspecting machine learning models and debugging software. I write about how models behave when the inputs change, from a prompt in Roman Urdu to a compressed image.
 
-**[Projects](#full-stack-projects)** &nbsp; · &nbsp; **[10 articles](#articles)** &nbsp; · &nbsp; **[Experiments](#machine-learning-experiments)** &nbsp; · &nbsp; **[MotionPad X](https://github.com/MudassirAbbass/motionpad-x)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/mudassirabbass)**
+**[Projects](#full-stack-projects)** &nbsp; · &nbsp; **[11 articles](#articles)** &nbsp; · &nbsp; **[Experiments](#machine-learning-experiments)** &nbsp; · &nbsp; **[MotionPad X](https://github.com/MudassirAbbass/motionpad-x)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/mudassirabbass)**
 
 <a id="field-notes"></a>
 
 ## Articles
 
 [**Field Notes**](https://github.com/MudassirAbbass/FieldNotes) &nbsp; · &nbsp; Select a title to read the full article here.
+
+<details>
+<summary><strong>11 &nbsp; One blank ID took my SQL result from 800 to zero</strong></summary>
+
+[Open this article in Field Notes ↗](https://github.com/MudassirAbbass/FieldNotes/blob/main/11-one-null.md)
+
+The query ran. No errors. And suddenly, everyone had replied to the survey.
+
+At least, that’s how I could have read the empty follow-up list.
+
+I built a small SQLite test with **1,000 fictional invitations and 200 matching replies**. I wanted the IDs with no linked reply.
+
+This worked on the first try.
+
+~~~sql
+SELECT id FROM invited
+WHERE id NOT IN (SELECT invite_id FROM replies);
+~~~
+
+It returned 800 IDs. Then I added one more reply with a missing ID (`NULL`) and ran the same query.
+
+**Zero rows.**
+
+For invitation 501, SQLite could rule out a match with all 200 known IDs. Could it rule out a match with the unknown one? No. The comparison came back unknown, and a `WHERE` clause keeps only rows that evaluate to true.
+
+So I asked a slightly different question. Can I find a reply that matches this invitation?
+
+~~~sql
+SELECT i.id FROM invited AS i
+WHERE NOT EXISTS (
+    SELECT 1 FROM replies AS r WHERE r.invite_id = i.id
+);
+~~~
+
+Back to 800. Filtering out `NULL` inside the original subquery worked here too.
+
+There’s a catch I’d care about more than the SQL. **“No linked reply” and “didn’t reply” mean different things.** Before sending a reminder, I’d set the unmatched reply aside for review. It might belong to someone on that list.
+
+In [Stack Overflow’s 2026 developer survey](https://survey.stackoverflow.co/2026/ai/data), 48% of the 14,304 people who answered the trust question said they trusted AI output when they could easily verify it.
+
+For a query like this, my first check is to add one messy row and predict the result before I hit Run.
+
+**What’s the first row you’d add to test a query from an AI assistant?**
+
+#SQL #DataEngineering #SoftwareTesting
+
+---
+
+[Run the experiment](https://github.com/MudassirAbbass/FieldNotes/blob/main/evidence/one_null.py) · [SQLite’s IN and NOT IN truth table](https://sqlite.org/lang_expr.html#the_in_and_not_in_operators)
+
+This example tests SQL behavior on synthetic data. No AI model was benchmarked.
+
+</details>
 
 <a href="https://github.com/MudassirAbbass/FieldNotes/blob/main/08-github-growth.md">
 <picture>
@@ -441,6 +494,12 @@ There is no universal quality threshold in these numbers. They describe three sy
 [Explore the data and scripts](https://github.com/MudassirAbbass/FieldNotes/tree/main/evidence) &nbsp; · &nbsp; [Back to articles ↑](#articles)
 
 ## Full-stack projects
+
+### [RunTab](https://github.com/MudassirAbbass/RunTab) · What do retries buy you?
+
+In a synthetic log of 48 AI tasks, a two-attempt limit would have saved **$4.44** and lost **7 completions**. Import your own CSV, move the limit and inspect every affected task. RunTab uses Python, SQLite and JavaScript.
+
+[View the dashboard](https://github.com/MudassirAbbass/RunTab/blob/main/docs/overview.png) · [Try the sample data](https://github.com/MudassirAbbass/RunTab/blob/main/examples/attempts.csv)
 
 ### What happens when the data shifts?
 
